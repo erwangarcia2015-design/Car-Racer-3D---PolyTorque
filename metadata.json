@@ -1,0 +1,6 @@
+{
+  "name": "Car Racer 3D",
+  "description": "High-speed 3D three-lane endless highway runner made by Erwan Garcia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
